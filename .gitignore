@@ -1,0 +1,9 @@
+# node_modules/
+# dist/
+# __pycache__/
+# *.py[cod]
+# *.tsbuildinfo
+# *.log
+# .env
+# .venv/
+# venv/

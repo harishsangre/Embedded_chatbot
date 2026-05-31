@@ -1,0 +1,8 @@
+2026-05-31 22:18:27 [info     ] mongodb_connecting             uri='mongodb+srv://harishsangre00:9977303453hH@f1.l0jaxsd.mongodb.net/agentic_ai?retryWrites=true&w=majority'
+2026-05-31 22:18:30 [warning  ] mongodb_unavailable_indexes_deferred error= uri='mongodb+srv://harishsangre00:9977303453hH@f1.l0jaxsd.mongodb.net/agentic_ai?retryWrites=true&w=majority'
+2026-05-31 22:18:30 [info     ] application_started            environment=development
+INFO:     127.0.0.1:17208 - "GET /v1/api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17210 - "GET /v1/api/agents/6a1c66055b16faef6a1453ae HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17212 - "GET /v1/api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17217 - "GET /v1/api/agents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17216 - "GET /v1/api/dashboard/stats HTTP/1.1" 200 OK
