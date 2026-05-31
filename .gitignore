@@ -4,6 +4,6 @@
 # *.py[cod]
 # *.tsbuildinfo
 # *.log
-# .env
-# .venv/
-# venv/
+.env
+.venv/
+venv/
